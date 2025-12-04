@@ -17,11 +17,6 @@ version | int4 | No | Defaults to 1. Increments on edits to approved items.
 original_id | uuid | Yes | Self-referencing Foreign Key. Used for version history.
 updated_at | timestamptz | No | ISO Date string.
 
-</body></html><!--EndFragment-->
-</body>
-</html>
-
-
 ### Contents JSON
 
 ```
